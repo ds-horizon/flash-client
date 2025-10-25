@@ -186,5 +186,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-- [GitHub Issues](https://github.com/dream-sports-labs/flash-client/issues)
+- [GitHub Issues](https://github.com/ds-horizon/flash-client/issues)
 - [Documentation](https://docs.d11platform.com/flash-client-sdk)
